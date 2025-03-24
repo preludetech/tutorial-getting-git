@@ -187,6 +187,19 @@ Here are a few things to explore while you do this:
 
 You should have the `git` command-line skills to try all these things out! 
 
+### IMPORTANT: To earn your certificate 
+
+In order to earn your certificate you need to:
+
+- Create a PR directly on a peer's repo
+- Push changed to your PR after the PR was created
+- Get your peer to merge the PR
+- Have a peer create a PR directly on your repo
+- Have your peer push changes to the PR after it was opened
+- Review and merge that PR 
+- Engage in discussion on both PRs making use of Github's review/discussion features
+
+
 ## Optional Side Quest: Learn about feature branching 
 
 Git branches are pretty powerful things. They are very flexible.  This flexibility can lead to a lot of chaos in a team project, so it is important for team members to decide on how they will use them.

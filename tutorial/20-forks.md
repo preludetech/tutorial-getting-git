@@ -32,6 +32,19 @@ Here are a few things to explore while you do this:
 
 You should have the `git` command-line skills to try all these things out! 
 
+
+### IMPORTANT: To earn your certificate 
+
+In order to earn your certificate you need to:
+
+- Create a fork of a peer's repo, make code changes on your fork, and make a PR to get these changes into your peer's repo
+- Push commits after the PR was created, and make sure those changes are represented in the PR
+- Get your peer to merge the PR
+- Have a peer create a PR on your repo via a fork
+- Have your peer push commits to their PR after the PR was created
+- Review and merge that PR 
+- Engage in discussion on both PRs making use of Github's review/discussion features
+
 ## Optional Side Quest: Contribute to an Open Source Project!
 
 This is quite a big challenge, but it is something very much worth trying. 
