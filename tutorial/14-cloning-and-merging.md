@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Cloning and pushing
-subtitle: 
+uuid: ff887e76-e1a2-43c3-add8-cab986cf869f
 ---
 
 So far we have spoken a lot about ways to back up your code:
@@ -203,8 +204,3 @@ You just learned how to do that.
 One thing to pay close attention to is this: A local repo does not automatically stay up to date with the remote repo. It does not automatically know about new branches and commits.
 
 If you want your local repo to "know" about all the things that have happened to the remote, then you need to `pull` the changes.
-
-
-
-
-

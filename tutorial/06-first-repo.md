@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: Making your first Git repo 
-subtitle: 
+subtitle: null
+title: Making your first Git repo
+uuid: a59f6016-21a9-4570-b7e7-da4f4df96a08
 ---
 
 We have covered a lot of ground already, at this point you should:

@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: Using Git from the command line 
-subtitle: 
+subtitle: null
+title: Using Git from the command line
+uuid: fc69652d-cc18-4fde-8963-8d462d0fb80b
 ---
 
 There are many ways to use Git. A lot of people like to use graphical tools such as GitKraken or SourceTree, but it's very useful to start off by learning how to use Git from the command line. 
@@ -67,4 +68,3 @@ Example: Whether you’re on macOS, Linux, or Windows, `git clone https://reposi
 When working with teams, you’ll often encounter specific workflows, scripts, or automation that rely on command-line Git. Understanding these commands allows you to integrate seamlessly into team processes.
 
 Example: Continuous integration pipelines frequently execute Git commands to pull code, tag versions, or manage branches. Knowing these commands helps you understand and even debug those systems.
-

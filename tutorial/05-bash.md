@@ -1,10 +1,9 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Bash and the Terminal
-subtitle: 
+uuid: b290bd27-d5a6-4d83-ac7f-47f45332baa7
 ---
-
-
 
 Before we start learning about Git commands, we'll need to cover a little bit of Bash. 
 

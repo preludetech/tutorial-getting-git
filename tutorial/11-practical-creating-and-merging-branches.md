@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: Practical: Creating and merging branches 
-subtitle: 
+subtitle: null
+title: 'Practical: Creating and merging branches'
+uuid: a12626dc-c122-4f0a-8339-97e602b98d2e
 ---
 
 In this section, we'll be making use of Git commands to create and merge branches.

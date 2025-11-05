@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Understanding "remote origin"
-subtitle: 
+uuid: e6abb644-1b26-4f07-b77d-6cb7fb2690c5
 ---
 
 When working with Git, you're often writing and committing code locally on your computer. But Git becomes truly powerful when you use it to collaborate with others or back up your work by connecting your local repository to a remote repository — a version of your repository hosted on a server, like GitHub, GitLab, or Bitbucket.
@@ -52,5 +53,3 @@ git remote remove origin # this removes your remote! Don't worry, you can put it
 
 git remote --help # remember that you can always use --help to see what options are available to you!
 ```
-
-

@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Creating and merging multiple branches
-subtitle: 
+uuid: 8d53ce82-c35f-429e-bf6b-a6971c365791
 ---
-
 
 In this section we will be creating and merging multiple branches. We'll also be dealing with our first ever **merge conflict!**
 
@@ -354,8 +354,4 @@ Now head to Github:
 
 - Do you remember how to check that your website is being deployed? Where can you monitor the automation? 
 - Click on the "Insights" tab and then click on "Network". Does what you see make sense?
-- Go visit your live website. Does it behave how you think it should? 
-
-
-
-
+- Go visit your live website. Does it behave how you think it should?

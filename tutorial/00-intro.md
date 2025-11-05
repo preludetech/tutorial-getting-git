@@ -1,7 +1,7 @@
 ---
 content_type: TOPIC
 title: Introduction
-# subtitle: 
+uuid: 4c0e1ad8-03bd-421d-8787-97331d6fe777
 ---
 
 This workshop is designed to get you comfortable with Git and Github. If you are new to programming then you might have heard of these tools, someone probably told you that they are important, or that they are used for teamwork, or that you need to know Git if you want to be successful in a dev career. All of this is True! 
@@ -42,4 +42,4 @@ If you come across a concept once then you are very likely to forget it. We will
 
 2. Realistic exercises
 
-You will be asked to apply what you know in a hands-on way. You'll get to see the theory come to life. This will help you retain information and build strong mental models of the concepts. 
+You will be asked to apply what you know in a hands-on way. You'll get to see the theory come to life. This will help you retain information and build strong mental models of the concepts.

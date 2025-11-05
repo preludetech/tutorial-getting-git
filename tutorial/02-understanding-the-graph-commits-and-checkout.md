@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Understanding Git's graph structure
-subtitle: 
+uuid: b0f8bd43-ff23-428f-aa64-5d5ec5c051c1
 ---
 
 In the last section, we may have made Git seem a little bit magical. But it's not magical, it's just clever.
@@ -109,4 +110,3 @@ And if you end up writing bad code that you are struggling to undo, you can use 
 There is still a lot to be said about the graph structure and what it allows. We still need to show you how Git allows collaboration between team members. 
 
 But before we go deeper into the theory, we'll start doing some practical work.
-

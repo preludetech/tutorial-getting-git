@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
-title: Understanding upstream branches 
-subtitle: 
+subtitle: null
+title: Understanding upstream branches
+uuid: 5f8db1cf-41c4-4918-ab00-ca627e511b9f
 ---
-
 
 In [the last section](./12-multiple-branches.md) you were given the challenge of pushing your new branches to Github.
 
@@ -93,4 +93,4 @@ Push one branch to Github and then explore `git branch -a -vv` and the Github we
 
 Keep adding commits and pushing changes, keep experimenting, until you are comfortable understanding what got pushed.
 
-When you are comfortable, you can merge your changes into your `main` branch, fix any conflicts that came up, and `push` your latest stuff to Github. 
+When you are comfortable, you can merge your changes into your `main` branch, fix any conflicts that came up, and `push` your latest stuff to Github.

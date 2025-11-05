@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: More Git commands 
-subtitle: 
+subtitle: null
+title: More Git commands
+uuid: 89f2a921-e508-46b0-be13-a79c8568d8f0
 ---
 
 We have covered a lot of ground! In this section we are going to touch on a few other commands you will likely come across in your developer journey. We wont go into these in great detail in this workshop. 

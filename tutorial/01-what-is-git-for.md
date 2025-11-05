@@ -1,9 +1,8 @@
 ---
 content_type: TOPIC
 title: What is Git for?
-# subtitle: 
+uuid: 96f1ca77-faa3-4e0e-9f5c-8af01f93768f
 ---
-
 
 Imagine this: you're working on a personal coding project, a brilliant idea that you’re certain will revolutionize… well, something. You spend hours crafting it, meticulously tweaking every detail. Then, one day, you make a change — a small change. You think, this will be great! But instead of greatness, your program breaks. Totally.
 

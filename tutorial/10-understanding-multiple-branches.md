@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
-title: Understanding multiple branches 
-subtitle: 
+subtitle: null
+title: Understanding multiple branches
+uuid: 5e8430cd-7d12-42a2-92ae-1cc355807de4
 ---
-
 
 In an [earlier section](./07-graph-branch-and-head.md) we touched on the concept of a branch. Do you remember what a branch is?  
 

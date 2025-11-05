@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
-title: Pull requests 
-subtitle: 
+subtitle: null
+title: Pull requests
+uuid: a779edd0-6457-4918-9df8-ad2e0b3e50f8
 ---
-
 
 Here is a scenario: Let's say you are working on a team of developers on a project. One of your team-mates was in charge of building a sign-up form feature. 
 

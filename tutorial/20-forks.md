@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: Forking a repo 
-subtitle: 
+subtitle: null
+title: Forking a repo
+uuid: 756a4c84-d00a-4764-ba86-b828216ff7a1
 ---
 
 The next concept worth knowing about is "forking".

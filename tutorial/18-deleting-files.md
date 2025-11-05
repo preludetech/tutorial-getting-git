@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: What happens when you delete a file?
-subtitle: 
+uuid: db5c89ef-08ae-4ea7-9ad9-79732f837c66
 ---
-
 
 If you delete a file by mistake, then you can use Git to recover it. Try this out:
 

@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
-title: Introduction to Github 
-subtitle: 
+subtitle: null
+title: Introduction to Github
+uuid: e6beac54-1866-4ed6-ab24-063fe580167c
 ---
 
 So far, we've seen how you can use Git on your local computer so that you can:

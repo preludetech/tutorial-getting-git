@@ -1,7 +1,8 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Gitignore
-subtitle: 
+uuid: b1e96a3f-2ff4-488c-98b5-fd02e3a7c746
 ---
 
 If you work on a serious project, then you are very likely to have a bunch of files in your local project directory that you don't want Git to track. 

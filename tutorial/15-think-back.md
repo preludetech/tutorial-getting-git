@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Think back
-subtitle: 
+uuid: d46eeb15-91ca-439b-b560-1c2c25b7de02
 ---
-
 
 At this point you know about how you can use Git for a few different things:
 
@@ -34,4 +34,4 @@ And make a habit of committing and pushing your code to a remote repo. Always do
 
 A lot of the time, when a junior developer gets their first job then they struggle to add value even if they know how to code. They just bump their heads on Git for weeks and frustrate their team-mates. It's a big problem!  
 
-You wont have that problem :) 
+You wont have that problem :)

@@ -1,9 +1,9 @@
 ---
 content_type: TOPIC
+subtitle: null
 title: Installing some software
-subtitle: 
+uuid: 273f22da-db7a-4a11-b124-737a66367fd3
 ---
-
 
 Before we move onto the practical work, we are going to need to make sure that you have the necessary software installed on your computer. 
 
