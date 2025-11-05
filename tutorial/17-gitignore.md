@@ -1,4 +1,8 @@
-# Gitignore
+---
+content_type: TOPIC
+title: Gitignore
+subtitle: 
+---
 
 If you work on a serious project, then you are very likely to have a bunch of files in your local project directory that you don't want Git to track. 
 

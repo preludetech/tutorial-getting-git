@@ -1,4 +1,8 @@
-# Cloning and pushing
+---
+content_type: TOPIC
+title: Cloning and pushing
+subtitle: 
+---
 
 So far we have spoken a lot about ways to back up your code:
 

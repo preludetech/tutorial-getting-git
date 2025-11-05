@@ -1,4 +1,10 @@
-# Making your first Git repo 
+---
+content_type: TOPIC
+title: Making your first Git repo 
+subtitle: 
+---
+
+# 
 
 We have covered a lot of ground already, at this point you should:
 

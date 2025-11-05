@@ -1,4 +1,9 @@
-# Installing some software
+---
+content_type: TOPIC
+title: Installing some software
+subtitle: 
+---
+
 
 Before we move onto the practical work, we are going to need to make sure that you have the necessary software installed on your computer. 
 

@@ -1,4 +1,8 @@
-# Practical: Creating and merging branches 
+---
+content_type: TOPIC
+title: Practical: Creating and merging branches 
+subtitle: 
+---
 
 In this section, we'll be making use of Git commands to create and merge branches.
 

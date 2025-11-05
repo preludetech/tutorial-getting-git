@@ -1,4 +1,9 @@
-# Pull requests 
+---
+content_type: TOPIC
+title: Pull requests 
+subtitle: 
+---
+
 
 Here is a scenario: Let's say you are working on a team of developers on a project. One of your team-mates was in charge of building a sign-up form feature. 
 

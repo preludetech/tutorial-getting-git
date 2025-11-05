@@ -1,4 +1,8 @@
-# Understanding Git's graph structure
+---
+content_type: TOPIC
+title: Understanding Git's graph structure
+subtitle: 
+---
 
 In the last section, we may have made Git seem a little bit magical. But it's not magical, it's just clever.
 

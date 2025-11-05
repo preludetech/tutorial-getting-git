@@ -1,4 +1,9 @@
-# A bit more about the git graph structure 
+---
+content_type: TOPIC
+title: A bit more about the git graph structure 
+subtitle: 
+---
+
 
 [Earlier](./02-understanding-the-graph-commits-and-checkout.md), we spoke about the Git graph structure. If we were to draw our 3 commits from the [last section](./06-first-repo.md) then they would look like this:
 

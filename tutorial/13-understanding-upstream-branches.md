@@ -1,4 +1,9 @@
-# Understanding upstream branches 
+---
+content_type: TOPIC
+title: Understanding upstream branches 
+subtitle: 
+---
+
 
 In [the last section](./12-multiple-branches.md) you were given the challenge of pushing your new branches to Github.
 

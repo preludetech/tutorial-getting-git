@@ -1,4 +1,9 @@
-# Understanding multiple branches 
+---
+content_type: TOPIC
+title: Understanding multiple branches 
+subtitle: 
+---
+
 
 In an [earlier section](./07-graph-branch-and-head.md) we touched on the concept of a branch. Do you remember what a branch is?  
 

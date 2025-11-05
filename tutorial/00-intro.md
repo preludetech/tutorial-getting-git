@@ -1,4 +1,8 @@
-# Introduction to this workshop 
+---
+content_type: TOPIC
+title: Introduction
+# subtitle: 
+---
 
 This workshop is designed to get you comfortable with Git and Github. If you are new to programming then you might have heard of these tools, someone probably told you that they are important, or that they are used for teamwork, or that you need to know Git if you want to be successful in a dev career. All of this is True! 
 

@@ -1,4 +1,8 @@
-# Using Git from the command line 
+---
+content_type: TOPIC
+title: Using Git from the command line 
+subtitle: 
+---
 
 There are many ways to use Git. A lot of people like to use graphical tools such as GitKraken or SourceTree, but it's very useful to start off by learning how to use Git from the command line. 
 

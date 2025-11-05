@@ -1,4 +1,10 @@
-# Bash and the Terminal
+---
+content_type: TOPIC
+title: Bash and the Terminal
+subtitle: 
+---
+
+
 
 Before we start learning about Git commands, we'll need to cover a little bit of Bash. 
 

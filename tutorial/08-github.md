@@ -1,4 +1,8 @@
-# Introduction to Github 
+---
+content_type: TOPIC
+title: Introduction to Github 
+subtitle: 
+---
 
 So far, we've seen how you can use Git on your local computer so that you can:
 

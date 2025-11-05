@@ -1,4 +1,9 @@
-# Creating and merging multiple branches
+---
+content_type: TOPIC
+title: Creating and merging multiple branches
+subtitle: 
+---
+
 
 In this section we will be creating and merging multiple branches. We'll also be dealing with our first ever **merge conflict!**
 

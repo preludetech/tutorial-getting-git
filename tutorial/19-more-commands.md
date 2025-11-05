@@ -1,4 +1,8 @@
-# More Git commands 
+---
+content_type: TOPIC
+title: More Git commands 
+subtitle: 
+---
 
 We have covered a lot of ground! In this section we are going to touch on a few other commands you will likely come across in your developer journey. We wont go into these in great detail in this workshop. 
 

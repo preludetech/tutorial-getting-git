@@ -1,4 +1,9 @@
-# What happens when you delete a file?
+---
+content_type: TOPIC
+title: What happens when you delete a file?
+subtitle: 
+---
+
 
 If you delete a file by mistake, then you can use Git to recover it. Try this out:
 

@@ -1,4 +1,8 @@
-# Understanding "remote origin"
+---
+content_type: TOPIC
+title: Understanding "remote origin"
+subtitle: 
+---
 
 When working with Git, you're often writing and committing code locally on your computer. But Git becomes truly powerful when you use it to collaborate with others or back up your work by connecting your local repository to a remote repository — a version of your repository hosted on a server, like GitHub, GitLab, or Bitbucket.
 
