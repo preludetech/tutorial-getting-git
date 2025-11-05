@@ -4,7 +4,6 @@ title: Forking a repo
 subtitle: 
 ---
 
-
 The next concept worth knowing about is "forking".
 
 Forking is often used in open source projects.  
@@ -13,7 +12,7 @@ You can learn all about forking [here](https://docs.github.com/en/pull-requests/
 
 And you can learn more about the forking workflow [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-## Challenge: Contribute to someone else's repo by using a fork
+# Challenge: Contribute to someone else's repo by using a fork
 
 In an [earlier section](./16-pull-requests.md) you were given the challenge of making a PR on someone else's repo and getting it merged. This challenge is similar, but now the challenge is to to it using a **fork.**
 
@@ -38,7 +37,7 @@ Here are a few things to explore while you do this:
 You should have the `git` command-line skills to try all these things out! 
 
 
-### IMPORTANT: To earn your certificate 
+## IMPORTANT: To earn your certificate 
 
 In order to earn your certificate you need to:
 
@@ -50,7 +49,7 @@ In order to earn your certificate you need to:
 - Review and merge that PR 
 - Engage in discussion on both PRs making use of Github's review/discussion features
 
-## Optional Side Quest: Contribute to an Open Source Project!
+# Optional Side Quest: Contribute to an Open Source Project!
 
 This is quite a big challenge, but it is something very much worth trying. 
 

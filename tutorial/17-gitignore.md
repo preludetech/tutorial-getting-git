@@ -8,7 +8,7 @@ If you work on a serious project, then you are very likely to have a bunch of fi
 
 You only want to track actual code that you wrote yourself. You don't want to store things that were automatically downloaded, auto-generated files, secrets,  sqlite test databases, or many other things. 
 
-## Imagine...
+# Imagine...
 
 Here is a scenario. Imagine that you are working on an e-commerce project with a team of developers. 
 
@@ -33,7 +33,7 @@ If that ends up messing with your test data then that can lead to confusing resu
 
 It would be much better if you just didn't commit your random test data.
 
-## What to ignore
+# What to ignore
 
 Here are some specific examples of things you wouldn't want to track:
 
@@ -45,13 +45,13 @@ There are many other examples.
 
 So if you run the command `git add .` then what you really need is for Git to stage all your changed files *except* for the ones you told it to ignore.
 
-## Telling Git what to ignore
+# Telling Git what to ignore
 
 You can configure this behaviour by creating a `.gitignore` file in your repo.
 
 When you create a `.gitignore` file then Git will always check that file when you run `git add .` and it will skip over whatever you tell it to. 
 
-## Let's make our own .gitignore file 
+# Let's make our own .gitignore file 
 
 Make a new directory called `ignore_me` and put some stuff in it. This can be anything at all - you can make some plain text files, html files, or even add pictures. So long as you put at least one file in your `ignore_me` directory, we are good to go.
 
@@ -105,17 +105,17 @@ git push
 
 Take a look at your repo on Github and make sure it all makes sense.
 
-## Demo video 
+# Demo video 
 
 [Here](https://www.youtube.com/watch?v=4ppjylNwACg) is a video that demonstrates the above.
 
-## Syntax
+# Syntax
 
 The gitignore file has it's own specific syntax. You can read about it [here](https://www.atlassian.com/git/tutorials/saving-changes/gitignore).
 
 There is no need to memorize this stuff, just try your best to understand what the different patterns allow. 
 
-## What to ignore
+# What to ignore
 
 [Here](https://github.com/github/gitignore) is a repo that contains a lot of `.gitignore` files. You can use this as a reference whenever you create a new project.
 

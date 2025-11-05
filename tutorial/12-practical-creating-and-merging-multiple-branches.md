@@ -7,19 +7,19 @@ subtitle:
 
 In this section we will be creating and merging multiple branches. We'll also be dealing with our first ever **merge conflict!**
 
-## Our branches
+# Our branches
 
 We'll be creating multiple features on our website. Each of those features will get a branch of its own:
 
-### Feature 1: Add link to contact page to home page
+## Feature 1: Add link to contact page to home page
 
 We need to make our site easier to navigate. We should be able to access our "contact" page from our home page. 
 
-### Feature 2: Implement a "portfolio" page
+## Feature 2: Implement a "portfolio" page
 
 Here we'll be creating a new page for showcasing portfolio projects. We'll add some basic information and then we'll add a link to our home page.
 
-## Create some branches
+# Create some branches
 
 Checkout your main branch and then create a new branch for each of the features.
 
@@ -29,7 +29,7 @@ git branch feature/contact_link
 git branch feature/portfolio_page
 ```
 
-### Note 
+## Note 
 
 Usually developers wouldn't work quite like this. If you personally needed to work on multiple features then it is generally best to work on one thing at a time - get one thing complete (or as close to complete as possible) and then move onto the next thing.
 
@@ -37,7 +37,7 @@ But it is very common for different developers to be working on different featur
 
 Of course these developers would be working on their own separate computers, with their own copies of the code. We'll talk more about this type of collaboration later!
 
-### A note on branch names
+## A note on branch names
 
 We are giving our branches funny names like `feature/...`. This is a common thing for developers to do. It gives a little bit more info about what the branch is for.
 
@@ -51,7 +51,7 @@ Here are some examples of how people sometimes name their branches:
 
 It is very useful to be explicit on things and **build good habits** even when you are working on your own personal projects!
 
-## Let's implement our contact page link 
+# Let's implement our contact page link 
 
 Checkout your `contact_link` feature branch:
 
@@ -99,7 +99,7 @@ git commit -m "Added contact page link to home page"
 
 Take a moment to go look at Github. Is everything as it should be?  
 
-## Let's implement the portfolio page feature 
+# Let's implement the portfolio page feature 
 
 First, checkout the correct branch:
 
@@ -156,7 +156,7 @@ Commit your changes:
 git add .
 git commit -m "added portfolio page"
 ```
-## Can you see the contradictions?
+# Can you see the contradictions?
 
 You'll notice that the contact link is not included in your `index.html` page in your current branch. You should be able to see that the two branches have changes that contradict each other. 
 
@@ -170,7 +170,7 @@ Often, multiple developers will need to write complicated features, and edit the
 
 So it's important to learn about how Git allows you to deal with contradictions like this.
 
-## Challenge - upstream branches
+# Challenge - upstream branches
 
 Can you figure out how to push your new branches to Github? Can you explore them there? 
 
@@ -187,7 +187,7 @@ Git does not assume that you will always be using the same remote repo (remember
 
 If you tell your local repo that the upstream for your local `feature/portfolio_page` is the `feature/portfolio_page` branch on your `origin` remote, then your repo will know that whenever you `git push` you will want to upload your commits to that specific place. 
 
-## A branch knows 3 things 
+# A branch knows 3 things 
 
 Remember earlier we said that a branch is a data structure and it only knows 2 things:
 
@@ -200,7 +200,7 @@ If you checkout a branch and then say `git push` then you push your commits to t
 
 You can configure the upstream to behave differently (eg: `push` to one upstream, and `pull` from a different one) but you usually dont need to do that kind of thing.
 
-## Time to merge 
+# Time to merge 
 
 Now we'll work to merge the two branches into `main`.
 
@@ -222,7 +222,7 @@ Take a moment to think about the commit graph. What do you think is happening he
 
 Take a look around your repo. Does everything look like you would expect?
 
-## Merging the portfolio branch: Conflict!
+# Merging the portfolio branch: Conflict!
 
 Now merge the second branch:
 
@@ -269,7 +269,7 @@ This page is now broken! If you open it in a web browser and look at it then it'
 
 ![](./images/merge-conflict-site.png)
 
-## Why do merge conflicts happen 
+# Why do merge conflicts happen 
 
 Merge conflicts happen when multiple branches "disagree" about what changes should be made to a file. This generally does not happen when there is only one developer working on a project. 
 
@@ -277,7 +277,7 @@ But sometimes there are multiple developers, and those developers could all be d
 
 Merge conflicts happen quite often in serious projects. So it is a good idea to put a lot of effort into understanding them!
 
-## How Git displays merge conflicts
+# How Git displays merge conflicts
 
 When there is a merge-conflict then Git will update the problem files and add text like this:
 
@@ -299,7 +299,7 @@ Take the time you need to understand it, and ask questions if you need to!
 
 Remember that merge conflicts are a fact of life. On big complicated projects, there can be a lot of conflicts and they can be a lot weirder than this one.  It's really worth understanding.
 
-## Fixing the conflict
+# Fixing the conflict
 
 Your job, as a developer, is to get the code into a state where:
 
@@ -348,7 +348,7 @@ git push
 
 Note that `git push` just worked this time, you didn't need to do anything fancy to make it work. Can you think of why?
 
-## Explore Github 
+# Explore Github 
 
 Now head to Github:
 

@@ -13,7 +13,7 @@ Now, there are 2 new concepts to introduce. These will help you make more sense 
 
 In this section we'll introduce the concept of a branch and the `HEAD`. 
 
-## What is a branch?
+# What is a branch?
 
 A branch is a data structure that contains:
 
@@ -40,7 +40,7 @@ Then when we created the third commit:
 
 For now, that's all you need to know about branches. We'll go into detail about how to make branches and what you can use them for a bit later. 
 
-## What is the `HEAD`?
+# What is the `HEAD`?
 
 In Git, `HEAD` is also like a bookmark. It points to where you currently are in your project’s history. It keeps track of which commit (snapshot of your project) or branch you are currently working on.
 
@@ -54,7 +54,7 @@ When you check out a specific commit: `HEAD` detaches and directly points to tha
 
 Think of `HEAD` as your current position in the Git timeline. It tells Git, “This is the point in the project’s history I’m working on right now.” It's almost like your current working directory in a terminal but, instead of pointing to a location in a directory structure, the `HEAD` points to a version of your repo.
 
-## Remember `git status`?
+# Remember `git status`?
 
 In the last section, you used `git status` a lot. I hope you read the output carefully! 
 
@@ -84,13 +84,13 @@ nothing to commit, working tree clean
 
 If you are not sure what these mean, play around with your local repo a bit - edit files, create commits, use the log and checkout different versions of your code. Try to get an idea of when the different messages come up.
 
-## Video 
+# Video 
 
 [Here](https://www.youtube.com/watch?v=XmZ41lr2PVg) is a video that explains the concepts above.
 
 And [here](https://www.youtube.com/watch?v=L8Mhq0CXGLE) is a video that only focuses on the detached HEAD state.
 
-## Practice and Play 
+# Practice and Play 
 
 Make sure you make the time to explore these concepts. Try making some changes to some of the files in your repo, make some commits, `checkout` different things. 
 

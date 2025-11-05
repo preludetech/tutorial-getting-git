@@ -17,27 +17,27 @@ Or worse, what happens when multiple team mates need to write code in the same f
 
 Suddenly, you’re spending more time arguing with your team-mates and untangling whose code is where than actually building your project.
 
-## Enter Git: Your Code’s Time Machine and Peacekeeper
+# Enter Git: Your Code’s Time Machine and Peacekeeper
 
 Here are some of the things Git can do: 
 
-### Never Lose Work Again
+## Never Lose Work Again
 
 With Git, every change you commit (we’ll explain what that means soon) is saved. Want to experiment with a new feature? Do it without fear — if it fails, Git has your back. You can roll back to a previous version like nothing ever happened.
 
-### Goodbye, Messy Version Names
+## Goodbye, Messy Version Names
 
 Instead of juggling files with confusing names, Git gives you a structured timeline of your project. You’ll always know what was done, when, and by who — without cluttering your folders. 
 
-### Team Collaboration Made Easy
+## Team Collaboration Made Easy
 
 Git doesn’t just save your work; it lets multiple people contribute to a project without stepping on each other’s toes. It keeps track of who did what and helps merge changes seamlessly. Even when conflicts arise, Git provides tools to resolve them.
 
-### Learning from Mistakes
+## Learning from Mistakes
 
 Git isn’t just about the what — it also captures the why. Each change can be documented with a message, creating a story of your project’s evolution. It’s like a built-in diary for your code.
 
-## Conclusion 
+# Conclusion 
 
 Learning Git may feel intimidating and weird at first, but it’s one of the most valuable skills you can add to your developer toolkit. It turns chaos into clarity, fear into confidence, and solo struggles into seamless teamwork. Whether you’re working on a personal project or collaborating with a global team, Git is the secret ingredient to writing better code — and keeping your sanity intact.
 

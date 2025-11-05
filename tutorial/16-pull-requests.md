@@ -26,7 +26,7 @@ Now imagine a team of 10 developers all wanting to merge their code into `main`.
 
 The situation described above is really common. It's common enough that Github and other Git hosts have created tools that help manage these conversations.
 
-## Managing the merge conversation with Github 
+# Managing the merge conversation with Github 
 
 If your team was using Github then your team mate would create/open a thing called a **PullRequest (PR)** when they wanted their code to be merged. 
 
@@ -34,7 +34,7 @@ If your team was using Github then your team mate would create/open a thing call
 
 When a person makes a **PR** on a repo then they are effectively saying: I want someone to look at the code in my branch, and I would like to `merge` it into our `main` branch. 
 
-## Viewing and creating PRs
+# Viewing and creating PRs
 
 On Github, navigate to your repo, then click on the "Pull Requests" tab to see a list of all the "open" PRs.
 
@@ -82,7 +82,7 @@ You will now get to a page that looks like this:
 
 Take a bit of time to explore. You should be able to see any commits you want to merge, and you'll be able to view your code changes.
 
-## Reviewing a PR 
+# Reviewing a PR 
 
 Let's pretend a team mate made the PR and they have asked you to review it. You would be able to find a link to the PR if you navigate to your repo's "Pull Requests" tab:
 
@@ -112,7 +112,7 @@ Take note that this form says "1 pending comment" at the bottom. This means that
 
 Fill in another comment, and click on "Submit Review".
 
-## Viewing the comments
+# Viewing the comments
 
 Now go navigate to the "Conversation" tab for your PR. Do you see your comments there?
 
@@ -120,7 +120,7 @@ Now go navigate to the "Conversation" tab for your PR. Do you see your comments 
 
 Note that you can add replies to the different comments. 
 
-## Play!
+# Play!
 
 Play with this for a bit. 
 
@@ -129,7 +129,7 @@ Play with this for a bit.
 - Make sure you can view the comments
 - Make sure you know when comments will show up on the "conversation" tab
 
-## Merge!
+# Merge!
 
 Now, on the conversation tab, scroll down and click on "Merge pull request" and then "Confirm merge".
 
@@ -143,7 +143,7 @@ You can get your merged PR to ve visible by editing the search term: Instead of 
 
 Feel free to poke around and explore.
 
-## Back to your computer
+# Back to your computer
 
 Now, on your computer, `cd` to your original repo, `checkout` main and do a `git pull`. 
 
@@ -157,15 +157,15 @@ What do you think these commands will do? Think about it before executing them.
 
 Make sure you understand what you are seeing!
 
-## More on PRs
+# More on PRs
 
 To learn more about PRs, check out the [Github documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). It is very thorough and the nice folks at Github work hard to keep it up to date!
 
-## When you are done here
+# When you are done here
 
 When you are done with this section, post a message to the Discord channel. Give us a link to your repo.
 
-## Challenge: Make a PR on someone else's personal_website repo 
+# Challenge: Make a PR on someone else's personal_website repo 
 
 This will take a bit of coordination. You'll need to speak to the other workshop participants to get this right :) 
 
@@ -192,7 +192,7 @@ Here are a few things to explore while you do this:
 
 You should have the `git` command-line skills to try all these things out! 
 
-### IMPORTANT: To earn your certificate 
+## IMPORTANT: To earn your certificate 
 
 In order to earn your certificate you need to:
 
@@ -205,7 +205,7 @@ In order to earn your certificate you need to:
 - Engage in discussion on both PRs making use of Github's review/discussion features
 
 
-## Optional Side Quest: Learn about feature branching 
+# Optional Side Quest: Learn about feature branching 
 
 Git branches are pretty powerful things. They are very flexible.  This flexibility can lead to a lot of chaos in a team project, so it is important for team members to decide on how they will use them.
 

@@ -12,7 +12,7 @@ Please take some time to read these docs. You should have all the tools you need
 
 When there are worked examples, including code or commands, please read them line by line. Make sure you understand each and every line! And remember to ask questions if you get stuck!
 
-## Git rebase 
+# Git rebase 
 
 Rebase rewrites history. It is often used instead of `git merge`.
 
@@ -20,13 +20,13 @@ Read [this](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase
 
 It's useful to know about Rebase becuse it is used very often. With rebase you can make sure your commit history is linear and this makes it easier to understand and navigate. 
 
-## Git stash 
+# Git stash 
 
 Sometimes you get into a situation where you are not quite ready to commit your code, but you need to switch branches and work on something else. This is where `git stash` comes in.
 
 Read [this](https://www.atlassian.com/git/tutorials/saving-changes/git-stash) for a good explanation.
 
-## Git tag
+# Git tag
 
 In Git, a tag is a kind of label that points to a specific commit. You can think of it as a branch that doesn't get updated. Once you have tagged a commit, then the tag will stay with that commit.
 
@@ -34,7 +34,7 @@ Tags are often used for tracking versions. Eg a specific commit can be tagged as
 
 Learn more [here](https://www.atlassian.com/git/tutorials/inspecting-a-repository/git-tag)
 
-## Undoing changes 
+# Undoing changes 
 
 Sometimes you will want to unstage a file, undo a commit, remove an ignored file or similar. 
 

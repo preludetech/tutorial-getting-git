@@ -8,7 +8,7 @@ In the last section, we may have made Git seem a little bit magical. But it's no
 
 In this section we'll be talking about the different concepts and data-structures that allow Git to do what it does. 
 
-## First, you need to know about graphs
+# First, you need to know about graphs
 
 The first thing you will need to know about are graphs. The word "graph" can mean different things to different people. In this context, a graph is a network of connected points.  Each point is called a "node", and the lines between them are called "edges". 
 
@@ -24,11 +24,11 @@ You can think of all sorts of different things as graphs:
 
 Some graphs are directed and some are undirected. If you were to draw the relationships in your family tree then you could use arrows to make sure that all the parent/child relationships are shown in the same way. 
 
-## Video 
+# Video 
 
 [Here](https://www.youtube.com/watch?v=IjfSA3kMQP0) is a video explaining how graphs work. This video explains a few different types of graphs, and has some examples not in the text.
 
-## Back to Git 
+# Back to Git 
 
 To understand how Git works, it’s helpful to think of your project history as a graph — a network of connected points. 
 
@@ -44,7 +44,7 @@ We can draw this out like so:
 
 In Git terminology, each of the nodes on the  graph represents a commit, and the connections between them represent how those commits are related. This graph structure is what makes Git so powerful.
 
-## What Are Commits?
+# What Are Commits?
 
 A commit is a data structure. It is like a snapshot of your project at a specific moment in time.
 
@@ -62,7 +62,7 @@ You can recreate the state of a project at any point in time by starting with an
 
 You'll see this illustrated in a more practical way later on.
 
-## How Commits Form a Graph
+# How Commits Form a Graph
 
 Each commit in Git points back to its parent commit, forming a directed acyclic graph (DAG). This is a fancy way of saying:
 
@@ -83,11 +83,11 @@ This is done with the `checkout` command. We'll see this in action later.
 
 If you think of each commit as a snapshot of the entire code base at a point in time then you can use the `checkout` command to load that snapshot. It's a bit like time travel.
 
-## Video 
+# Video 
 
 You can see the git commit graph explained in a video [here](https://www.youtube.com/watch?v=d1qovsLTUcY)
 
-## Version control for the win!
+# Version control for the win!
 
 Given what we have covered so far, Git already seems very powerful.
 
@@ -104,7 +104,7 @@ If you can create and checkout commits then you no longer need to rely on keepin
 
 And if you end up writing bad code that you are struggling to undo, you can use git to load the last working version of your code!
 
-## That's enough theory for now
+# That's enough theory for now
 
 There is still a lot to be said about the graph structure and what it allows. We still need to show you how Git allows collaboration between team members. 
 

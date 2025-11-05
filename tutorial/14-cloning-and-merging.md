@@ -15,7 +15,7 @@ In this section we'll talk about how you can:
 - download the latest commits on a branch  (`git pull`)
 - download new branches, for example, if your team mate pushes a feature branch and you want to look at their code
 
-## Clone 
+# Clone 
 
 In a terminal on your local computer, `cd` into the directory where you store all your repos. In my setup that would mean my `workspace` directory. So I would use the command `cd ~/workspace`. Yours might be somewhere different.
 
@@ -57,7 +57,7 @@ Resolving deltas: 100% (14/14), done.
 
 You will now see that there is a new directory called `personal_website_copy`. Change into this directory using `cd personal_website_copy`.
 
-## A note on the `git clone` command
+# A note on the `git clone` command
 
 We use this form of the command:
 
@@ -81,7 +81,7 @@ git clone git@github.com:sheenarbw/getting-git-website.git
 
 Try typing in `git clone --help` to see how this is explained in the docs.
 
-## Let's explore the clone
+# Let's explore the clone
 
 Take a look around for yourself:
 
@@ -92,7 +92,7 @@ Now, type in `git branch`. How many branches do you see? This should be a bit su
 
 Now try `git branch -a`. You should be able to see all your remote branches.
 
-## Let's commit some changes
+# Let's commit some changes
 
 For this section, we'll be working with your `personal_website_copy` repo. Let's update our `README.md` file:
 
@@ -123,7 +123,7 @@ You can see the live version of this website [here](PUT_YOUR_WEBSITE_URL_HERE)
 
 Now `commit` your changes and `push` them to Github. You can make sure that everything pushed correctly by using the `git branch -a -vv` command or by using the Github website.
 
-## Go back to your original local repo 
+# Go back to your original local repo 
 
 At this point you should have two copies of your repo, and these will be in different directories:
 
@@ -168,7 +168,7 @@ This tells us that:
 
 Type in `git branch -a` again. Can you see how it changed? You should be able to see a line like this `remotes/origin/feature/readme`.
 
-## Checking out the remote branch 
+# Checking out the remote branch 
 
 Execute this command `git checkout feature/readme`. 
 
@@ -187,7 +187,7 @@ What do you think will happen now if you try these commands:
 - `git log`
 - `git branch -vv`
 
-## Why is this useful?
+# Why is this useful?
 
 Usually you wont have 2 separate copies of the same repo on your computer. But it is very normal for 2 or more different people to have their own copies of a repo on their separate computers.
 
@@ -198,7 +198,7 @@ If there are multiple devs working on a project then this kind of thing happens 
 
 You just learned how to do that.
 
-## Important 
+# Important 
 
 One thing to pay close attention to is this: A local repo does not automatically stay up to date with the remote repo. It does not automatically know about new branches and commits.
 

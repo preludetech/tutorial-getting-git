@@ -14,19 +14,19 @@ You are going to need:
 
 The installation instructions will be different for different operating systems.
 
-## If you are running Linux or WSL
+# If you are running Linux or WSL
 
 You will already have Bash installed and available.
 
 Open up a terminal and then follow the instructions [here](https://git-scm.com/downloads/linux) to install Git. 
 
-## If you are running MacOS 
+# If you are running MacOS 
 
 You will already have Bash or Zsh installed and available. Both of these will work in the same way.
 
 Open up a terminal and follow the instructions [here](https://git-scm.com/downloads/mac) to install Git
 
-## If you are running Windows 
+# If you are running Windows 
 
 Follow the instructions [here](https://git-scm.com/downloads/win) to install Git on Windows.
 
@@ -34,7 +34,7 @@ Once Git is installed, make sure you can launch the Git Bash program.
 
 You can learn more about Git for Windows [here](https://gitforwindows.org/)
 
-## IMPORTANT Git configuration 
+# IMPORTANT Git configuration 
 
 Once you have Git installed, open up a terminal and type in the following commands:
 

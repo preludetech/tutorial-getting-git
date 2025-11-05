@@ -8,7 +8,7 @@ In this section, we'll be making use of Git commands to create and merge branche
 
 We'll be working with your personal website repository.
 
-## Let's create a branch 
+# Let's create a branch 
 
 Let's say we want to add a new feature to your website. We'll make a new page for your contact information. 
 
@@ -69,7 +69,7 @@ Write this inside the file:
 
 Now commit your changes and leave a sensible commit message, for example, "added contact page"
 
-## Git log
+# Git log
 
 Take a look at your `git log` again. 
 
@@ -135,7 +135,7 @@ git push
 
 This time, `git push` just worked! We didn't need to do any fancy `--set-upstream origin` stuff. We'll explore why a little later.
 
-## Explore Github 
+# Explore Github 
 
 In your web browser, navigate to your repo on the Github website.
 
@@ -168,7 +168,7 @@ Lastly, click on the `Insights` tab and then click on `Network`. This will give 
 Try hover over each of the commits in the graph. What happens?
 What happens if you click on one of them?
 
-## Now, back to your local repo
+# Now, back to your local repo
 
 Take a look at your `git log` and `git status`. Take note of what you see there. Is it what you expect?
 
@@ -182,7 +182,7 @@ Check your `git log` and `git status` again. What do you notice? What is the dif
 
 You can switch between the branches as many times as you need to!
 
-## Merge time!
+# Merge time!
 
 Now checkout your main branch and merge your feature branch. 
 
@@ -195,7 +195,7 @@ Push your code to Github once again.
 
 Go and explore Github again. Is everything as you would expect? Is anything surprising?
 
-## Recap 
+# Recap 
 
 You have made one branch and you have merged it. That's a good start! 
 

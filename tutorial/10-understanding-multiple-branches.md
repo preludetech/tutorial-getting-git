@@ -9,7 +9,7 @@ In an [earlier section](./07-graph-branch-and-head.md) we touched on the concept
 
 If you don't remember, then go back and check! 
 
-## Visualising multiple branches  
+# Visualising multiple branches  
 
 We spoke about making a few commits on a project. We ended up with a graph that looked like this:
 
@@ -29,7 +29,7 @@ Remember how a branch is a pointer to a specific commit? In the diagram above we
 
 We have `main` and then 2 different feature branches: `feature_1` and `feature_2`. In a real project each of these feature branches could "belong" to different people. For example, Alice might be working on an authentication feature, while Bob is working on a user-profile feature.
 
-## Checking out a branch
+# Checking out a branch
 
 If you look at the `feature_1` branch in the diagram above, then you will see it points to commit number 7. Commit 7's parent is 6, and 6's parent is 4, etc.  If we were to `git checkout feature_1` then that would point our `HEAD` at `feature_1`, so we would be at commit number 7.  
 
@@ -41,11 +41,11 @@ In other words, the `feature_1` branch is **NOT** aware of the changes in commit
 
 Similarly, if you were to `git checkout main` then the files and directories you see would be due to commits 1, 2, 3 and 5. 
 
-## Video 
+# Video 
 
 [Here](https://www.youtube.com/watch?v=lbrvSo1Rh6k) is a video that explains the above.
 
-## Why is ths useful?
+# Why is ths useful?
 
 Let’s imagine a team of three developers — Alice, Bob, and Charlie — working on an app for managing recipes.
 
@@ -73,7 +73,7 @@ Now, let's say Bob is able to complete his feature's code while the other two de
 
 Git and Github have tools that allow the team to review Bob's work and **merge** it into the main branch. His work wont be **merged** into the main branch until the team have agreed that it is good enough. This way, the main branch can be kept clean and working.
 
-## Merging 
+# Merging 
 
 In the last section we mentioned the word "merge". Let's take a moment to talk about what that means:
 

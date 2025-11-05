@@ -13,7 +13,7 @@ So far, we've seen how you can use Git on your local computer so that you can:
 
 This is powerful already! But Git can do a whole lot more!
 
-## Remote backup 
+# Remote backup 
 
 The next thing we are going to cover is: How to keep a backup of your work online. Backing your stuff up is useful for a few reasons:
 
@@ -23,7 +23,7 @@ The next thing we are going to cover is: How to keep a backup of your work onlin
 
 We'll be setting up our personal_website repo so that we can back it up to a service called Github. 
 
-## What is Github?
+# What is Github?
 
 Here is a quote from [Wikipedia](https://en.wikipedia.org/wiki/GitHub):
 
@@ -33,7 +33,7 @@ Here is a quote from [Wikipedia](https://en.wikipedia.org/wiki/GitHub):
 
 So, it's really worth knowing about!
 
-## First, Sign up
+# First, Sign up
 
 Github is free to use. If you haven't signed up yet, do it now:
 
@@ -47,7 +47,7 @@ Github is free to use. If you haven't signed up yet, do it now:
 2. Choose a username you will be happy with for a long time. You can use your own name, a social-media handle, or something awesome. You can change it later, but that can be inconvenient for a lot of reasons
 
 
-## Make a repo on Github
+# Make a repo on Github
 
 Once you are logged in, go to your profile page. The url will be like this: https://github.com/YOUR_USERNAME_HERE  (please use your own username in the url!) 
 
@@ -71,7 +71,7 @@ You should now see a page that looks like this:
 
 ![](images/repo%20created.png)
 
-## Configure your local repo
+# Configure your local repo
 
 Now, you'll need to set up your local repo (your your local personal_website repo from the last section) so that it knows about the repo you created on Github. Then you will be able to back your code up and save it to Github.
 
@@ -109,7 +109,7 @@ remote: Please see https://docs.github.com/get-started/getting-started-with-git/
 fatal: Authentication failed for 'https://github.com/sheenarbw/second-brain.git/'
 ```
 
-## Authentication 
+# Authentication 
 
 Github works hard to keep your code safe. And, as nice as passswords are, entering your password at the command line every time you push your code is not the most secure thing to do. It's also quite inconvenient. 
 
@@ -152,7 +152,7 @@ Now your terminal should say something like this:
 ✓ Logged in as YOUR_USERNAME
 ```
 
-## Try pushing again
+# Try pushing again
 
 Now, in your repo, try execute your git push command again:
 
@@ -164,7 +164,7 @@ Now it will push correctly!
 
 Once all the commands have been executed successfully, move forward. But if you get any errors you can't solve, please ask for help!
 
-## Exploring Github
+# Exploring Github
 
 Now, in your web browser, go look at your repo on Github. The url will be something like this: `https://github.com/YOUR-USERNAME/YOUR-REPO-NAME`. If you are already on that page, then refresh the page. 
 
@@ -185,7 +185,7 @@ Here are a few challenges for you. Try to figure out how to do these by navigati
 - If you click on the latest commit message (in the screenshot, it is "Personalised index page") then what happens? Can you make sense of what you see? Can you navigate to the commit's parent?
 - Can you navigate to a page that shows a list of all the commits?
 
-## Github Pages: Free website hosting! 
+# Github Pages: Free website hosting! 
 
 One really cool thing about Github is that it allows you to host simple websites for free!
 
@@ -211,7 +211,7 @@ Your website url will be something like this `https://YOUR_USERNAME.github.io/YO
 
 You can share that URL with whoever you want and they'll be able to see it!
 
-## Make a change to your `index.html` file 
+# Make a change to your `index.html` file 
 
 On your local computer, open up your `index.html` file in a text or code editor.
 
@@ -243,7 +243,7 @@ Now you can go and look at your Github Actions again. You'll see that there is a
 
 Take a look at your website and make sure.
 
-## Optional Side Quest: Github Profile Personalisation
+# Optional Side Quest: Github Profile Personalisation
 
 Github allows all sorts of personalisation. You can upload a profile picture, add social media links to your account, and change your profile page so that it says what you want it to say. 
 

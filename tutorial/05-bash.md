@@ -15,13 +15,13 @@ Think of Bash as
 1. Your Computer's Command Listener: You type commands, and Bash makes sure the computer understands and executes them.
 2. A Command Line Interface (CLI): Bash runs in a terminal, which is a window where you can enter and run text-based commands.
 
-## Why Learn Bash?
+# Why Learn Bash?
 
 - **Powerful Control**: You can perform tasks like moving files, installing programs, or automating repetitive work faster than you could with a mouse.
 - **Widely Used**: It works on most Linux and macOS systems, and many programming tasks rely on Bash.
 - **Scripting**: With Bash, you can write scripts—small programs that perform a series of commands automatically.
 
-## What Does Bash Look Like?
+# What Does Bash Look Like?
 
 When you open a terminal, you'll often see something like this:
 
@@ -31,17 +31,17 @@ Note that it is likely to look different on different computers - if you are run
 
 This is the command prompt, where Bash waits for your instructions. You type commands here, and when you press Enter, Bash will execute them.
 
-## Understanding Bash 
+# Understanding Bash 
 
 Bash is a very big topic, it's a whole language! We wont cover all of it, just the basics that you will need to know for understanding Git.
 
-### Video 
+## Video 
 
 [Here](https://www.youtube.com/watch?v=prjBzXRIAd0) is a video that explains the main concepts and commands we'll be using.  
 
 Now, it's very important that you put effort into practising bash a bit. Don't just watch the video and then move on - read through the rest of this chapter and test these commands out on your own computer. 
 
-### Entering commands 
+## Entering commands 
 
 If you want to give Bash a command, then you type it in and press Enter. That's it. 
 
@@ -49,7 +49,7 @@ Try this command: `date`.
 
 Can you get it to execute? What did it do? 
 
-### Current working directory
+## Current working directory
 
 If you were to open up a graphical file browser then you would be able to click buttons to navigate to different directories and see what files are inside those directories. You would also be able to interact with those files and directories.
 
@@ -59,7 +59,7 @@ The current working directory is the folder Bash is "focused on". It’s like th
 
 When you open a terminal, Bash starts in a specific folder (usually your home directory), and this folder is your current working directory until you move to another one.
 
-### Commands for navigating 
+## Commands for navigating 
 
 Here are a few commands you'll need to be familiar with as we learn Git:
 
@@ -67,7 +67,7 @@ Here are a few commands you'll need to be familiar with as we learn Git:
 - `ls`: This lists the contents of the current directory 
 - `cd`: This one is for changing the directory to a different one. This command is special - when you call this command then you need to tell Bash which directory you need to change to. 
 
-### The `cd` command structure
+## The `cd` command structure
 
 If you want to tell Bash to change to a directory, then you need to use an argument to change to the right directory. 
 
@@ -93,13 +93,13 @@ I can also navigate to a parent directory like so:
 
 ![](images/terminal-cd-up.png)
 
-## Play with it a bit! 
+# Play with it a bit! 
 
 It's very important that you are comfortable with the concepts in this section! They will come up again and again in different circumstances in your coding career.
 
 Open up a terminal and play with the commands. Are you able to navigate around your computer?
 
-## The directory structure is a graph
+# The directory structure is a graph
 
 Remember we were talking about graphs earlier? Well, the directory structure is a special kind of graph called a "tree". Each node on the graph represents either a file or a folder, and the lines between the nodes are the parent/child relationships between the nodes.
 
@@ -125,7 +125,7 @@ Your project's "root" directory is "website" because it contains everything else
 
 Also, your whole computer's file-system has a root directory. 
 
-## Relative paths
+# Relative paths
 
 We have used the `cd` command to move from one directory to another. But so far we can only move from parent directories to children, or vice versa.
 
@@ -171,7 +171,7 @@ cd ..
 cd css
 ```
 
-## Absolute paths
+# Absolute paths
 
 Up until now, we have been making use of "relative" paths when telling `cd` where to go:  
 
@@ -205,7 +205,7 @@ Comparing Absolute and Relative Paths
 | Flexibility | 	Works from anywhere	|  Depends on your current location | 
 | Example Command	| cd /home/username/projects	|  cd projects (if already in /home/username) | 
 
-## Home directory
+# Home directory
 
 Another thing you will hear about from time to time is the `home` directory.
 
@@ -230,7 +230,7 @@ Try this:
 
 Now you know where your home directory is.
 
-## Paths relative to home
+# Paths relative to home
 
 The ~ character allows you to quickly type in paths that are relative to your home directory. 
 
@@ -240,7 +240,7 @@ For example, you can say:
 cd ~/Documents
 ```
 
-## More bash commands 
+# More bash commands 
 
 Here are a few more things you will find useful:
 
@@ -280,7 +280,7 @@ touch /path/to/file
 
 ```
 
-## Optional Side Quest: Oh My Zsh 
+# Optional Side Quest: Oh My Zsh 
 
 If you want an extra challenge, you can customise your Bash experience. There are many ways to do this. One popular option is to make use of zsh and [Oh-My-Zsh](https://ohmyz.sh/)
 

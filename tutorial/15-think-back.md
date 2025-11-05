@@ -26,7 +26,7 @@ Git is an industry-standard tool. It has been adopted by nerds from many walks o
 
 I hope that you can see why.
 
-## Advice
+# Advice
 
 For now on, whenever you start a new dev project, start off by making a Git repo. It's always a good first step!
 

@@ -12,7 +12,7 @@ And it's weird and confusing at first for most people.
 
 This workshop will take you through all the critical Git skills. We will go through the theory you'll need to know, and we'll get our hands dirty with practical exercises. 
 
-## Self-paced 
+# Self-paced 
 
 Everybody who is taking part in this tutorial is different. There are people who are relatively new to programming, and there are people who have been around the block. 
 
@@ -22,7 +22,7 @@ Remember that this is not a race! Take the time you need to understand each step
 
 Please take the time you need!
 
-## Getting the most out of this tutorial
+# Getting the most out of this tutorial
 
 There is a good chance that you will come across concepts that are not familiar to you as you move through this tutorial. This is expected. Take the time to understand things. 
 
@@ -32,7 +32,7 @@ Don't be afraid to ask questions. Don't feel bad if you are missing a piece of f
 
 Many people in this workshop are very new to coding. Here is some advice that will serve you forever: Get really good at asking questions. Asking questions is a super power! If you get good at getting the help you need then you'll get more help, you'll go further faster.
 
-## Structure 
+# Structure 
 
 This workshop aims to give you some robust skills. This is not entertainment. We want you to retain the skills as time continues. That means we will be relying on some tried and true, science-backed teaching mechanisms.
 

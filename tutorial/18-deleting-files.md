@@ -39,7 +39,7 @@ git add .
 git commit -m "deleted the file again"
 ```
 
-## View the deleted file 
+# View the deleted file 
 
 You can use `git log` to see the commit where your file was added:
 
@@ -59,7 +59,7 @@ Date:   Tue Jan 14 14:12:15 2025 +0200
 
 You can now use `checkout` to look at what was in the file before it was deleted.
 
-## Restoring the deleted file
+# Restoring the deleted file
 
 Checkout your `main` branch, then use the following command: 
 
@@ -79,7 +79,7 @@ Now your `delete_this.md` file will be visible in your project directory. Go and
 
 Run `git status` and make sure you understand what it says.
 
-## Security implications
+# Security implications
 
 Beginner developers sometimes make the mistake of committing secret files to their repos. For example `my_secret_key.json` or `password.txt` or similar. They often add the file to their repo, commit some changes, push those changes, and then panic and delete the files and make another commit.
 
@@ -91,6 +91,6 @@ If you are working with a public repo hosted on Github then this mistake will br
 
 As a rule: **NEVER EVER COMMIT SECRETS** unless you are fine with people having access to those secrets. 
 
-## Video 
+# Video 
 
 [Here](https://www.youtube.com/watch?v=bNCRjMIyJyA) is a video that demonstrates the above. It also explains the security implications.

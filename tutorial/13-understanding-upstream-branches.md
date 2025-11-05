@@ -7,7 +7,7 @@ subtitle:
 
 In [the last section](./12-multiple-branches.md) you were given the challenge of pushing your new branches to Github.
 
-## Exploring branches
+# Exploring branches
 
 Earlier, we used the command `git branch` to see what branches were available. 
 
@@ -60,7 +60,7 @@ This tells us that our local `feature/contact_page` branch is set up so that it 
 
 You can also type in `git branch -a -vv` - this will give you an idea of which remote branches are out of date. Can you see how?
 
-## Pushing specific branches 
+# Pushing specific branches 
 
 Git is a **distributed** version control system. The basic idea is that every copy of the repo will get a copy of every commit. But, you do have to choose when to `push` (upload) and `pull` (download) the different commits. It doesn't happen automatically, you are in control!
 
@@ -75,7 +75,7 @@ This will upload all the commits that are in the history of the `feature/contact
 
 It will not automatically push the commits that are on your portfolio or main branch. It will only update the `upstream`.
 
-## Challenge 
+# Challenge 
 
 Make some changes to your website.
 

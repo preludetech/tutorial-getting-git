@@ -4,8 +4,6 @@ title: Making your first Git repo
 subtitle: 
 ---
 
-# 
-
 We have covered a lot of ground already, at this point you should:
 
 - have a basic idea of how the Git graph structure works
@@ -17,13 +15,13 @@ If you aren't comfortable with any of that stuff, please go back and revisit it!
 
 Learn to ask good questions! It's a super-power! 
 
-## Your project 
+# Your project 
 
 For the rest of this workshop, you will be using Git to track changes on a project. You'll be making a very simple personal website. You'll even host it on the web! 
 
 Don't worry, you don't need to know anything about web development to follow along. We'll be keeping the web stuff really basic and showing you what to do every step of the way.
 
-## Video 
+# Video 
 
 If you are struggling to follow along with the instructions here, [this video](https://www.youtube.com/watch?v=N9XmEnP6aF0) will help.
 
@@ -31,7 +29,7 @@ Make sure you read this document even if you watch the video!
 
 And make sure you actually do the work. Type in the commands and play with this stuff! You cannot master a skill by watching someone talk.
 
-## Stay organised!
+# Stay organised!
 
 As you move forward in your software development journey, you will be writing a lot of code for a lot of different projects. It's important to stay organised! 
 
@@ -46,7 +44,7 @@ Here is how I organise my projects:
 
 So if I want to navigate to any project, I can say: `cd ~/workspace/project_name`. 
 
-## Let's make a repository
+# Let's make a repository
 
 Create a new directory for your website, let's call it `personal_website`. Then `cd` into the new directory.
 
@@ -72,7 +70,7 @@ Use `ls -a` to see what Git created. It created a directory called `.git`.
 
 The `.git` folder is a perfectly normal directory. This is where Git stores information about your repo. It'll keep track of your commits here. 
 
-## Making a change
+# Making a change
 
 Next up, let's create a file:
 
@@ -86,7 +84,7 @@ Put the following text inside your README file and save it:
 This website is being created as part of a [Prelude](https://prelude.tech/) Getting Git workshop.
 ```
 
-## Git status 
+# Git status 
 
 The `git status` command can be used at any time. It will give you a short summary of the status of your repo. Try it now. 
 
@@ -106,7 +104,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 We'll be using `git status` a lot during this tutorial. Always read the output really carefully! Some of it wont make all the sense just yet, but it will become familiar as we move forward.
 
-## Track changes
+# Track changes
 
 Git is cool because it doesn't jump to conclusions about what it should do. You get to choose what to commit and when.
 
@@ -142,7 +140,7 @@ Changes to be committed:
         new file:   README.md
 ```
 
-## Commit your staged files
+# Commit your staged files
 
 Here is a command you can use to create your first commit:
 
@@ -154,7 +152,7 @@ This tells Git to take the changes you have staged and remember about them. It a
 
 Try type in `git status` again and see what it looks like now.
 
-## Let's make more changes 
+# Let's make more changes 
 
 Now create another file in the root of your project. Let's call it `index.html`
 
@@ -176,13 +174,13 @@ Put the following text inside your index.html file and save it:
 </html>
 ```
 
-## Create another commit 
+# Create another commit 
 
 Now make another commit with your changes. Try to remember what `git status`, `git add` and `git commit` do and how to use them. 
 
 Make sure you give your new commit a meaningful message, for example `Created index page`.
 
-## Personalise your index page
+# Personalise your index page
 
 If you open your `index.html` page in your web browser (Firefox, Chrome or whatever you are using), then you'll see that it is a working web page. 
 
@@ -200,7 +198,7 @@ Then create another commit. Give it a nice message, for example "Personalised in
 
 You should now have 3 commits.
 
-## Viewing the log 
+# Viewing the log 
 
 Type in the following command:
 
@@ -241,7 +239,7 @@ For each commit, you can see:
 - when it was created
 - the commit message 
 
-## Viewing a commit's details
+# Viewing a commit's details
 
 Each commit has a unique hash. You can think of a hash as a special address. The hashes for your commits will be different to mine. 
 
@@ -267,7 +265,7 @@ Try it for yourself! But make sure you use hashes from your own git log!
 
 Read through the entire output from the `git show` command
 
-## Reflog 
+# Reflog 
 
 Another way to view the git log is using the `git reflog` command. Try it out!
 
@@ -287,7 +285,7 @@ Does `git show` work with the shorter hashes? Try it out and see for yourself. E
 git show 5fb2a12
 ```
 
-## Checkout 
+# Checkout 
 
 Use the `git checkout` command to make your files look like they did at a specific point in time. This is like time travel.
 
@@ -323,7 +321,7 @@ git checkout master
 
 Again, look at your files and your `git log`. You should now have everything restored to the latest version.
 
-## Solidify your knowledge 
+# Solidify your knowledge 
 
 We went through a whole lot of commands in this section. There is a lot to remember and understand. 
 
@@ -335,7 +333,7 @@ If you try your best to remember the commands then that will help you remember t
 
 If you can explain the commands in your own words then that will help you to build stronger mental frameworks so that you will understand new concepts faster.
 
-### Commands covered in this section
+## Commands covered in this section
 
 Here are all the commands covered in this section. Were you able to remember them all?
 
