@@ -36,10 +36,11 @@ Many people in this workshop are very new to coding. Here is some advice that wi
 
 This workshop aims to give you some robust skills. This is not entertainment. We want you to retain the skills as time continues. That means we will be relying on some tried and true, science-backed teaching mechanisms.
 
-1. Spaced repetition 
+1. **Spaced repetition** 
 
-If you come across a concept once then you are very likely to forget it. We will revisit concepts a few times in different ways.
+    If you come across a concept once then you are very likely to forget it. We will revisit concepts a few times in different ways.
 
-2. Realistic exercises
+2. **Realistic exercises**
 
-You will be asked to apply what you know in a hands-on way. You'll get to see the theory come to life. This will help you retain information and build strong mental models of the concepts.
+    You will be asked to apply what you know in a hands-on way. You'll get to see the theory come to life. This will help you retain information and build strong mental models of the concepts.
+

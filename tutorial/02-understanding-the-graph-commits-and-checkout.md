@@ -17,6 +17,9 @@ Here is an example:
 
 ![](images/graph1.drawio.svg)
 
+<c-picture  src="images/graph1.drawio.svg"  alt="Graph example" caption="Example of a graph"
+  />
+
 You can think of all sorts of different things as graphs: 
 
 - The internet is a graph: There are many web pages (nodes) that link to each other (edges)
@@ -28,6 +31,9 @@ Some graphs are directed and some are undirected. If you were to draw the relati
 # Video 
 
 [Here](https://www.youtube.com/watch?v=IjfSA3kMQP0) is a video explaining how graphs work. This video explains a few different types of graphs, and has some examples not in the text.
+
+<c-youtube video_id="IjfSA3kMQP0" video_title="What is a Graph?"/>
+
 
 # Back to Git 
 
